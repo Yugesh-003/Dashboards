@@ -1,0 +1,501 @@
+CustomerID,CustomerName,CustomerSegment,Country
+1,Customer_1,Small Business,UAE
+2,Customer_2,Consumer,UAE
+3,Customer_3,Small Business,UK
+4,Customer_4,Small Business,UAE
+5,Customer_5,Consumer,USA
+6,Customer_6,Consumer,Australia
+7,Customer_7,Small Business,France
+8,Customer_8,Corporate,Germany
+9,Customer_9,Small Business,Australia
+10,Customer_10,Small Business,China
+11,Customer_11,Small Business,Canada
+12,Customer_12,Small Business,USA
+13,Customer_13,Consumer,Germany
+14,Customer_14,Small Business,Australia
+15,Customer_15,Corporate,Canada
+16,Customer_16,Consumer,UK
+17,Customer_17,Corporate,USA
+18,Customer_18,Corporate,USA
+19,Customer_19,Corporate,UK
+20,Customer_20,Corporate,France
+21,Customer_21,Consumer,UK
+22,Customer_22,Consumer,USA
+23,Customer_23,Corporate,USA
+24,Customer_24,Corporate,Australia
+25,Customer_25,Consumer,UAE
+26,Customer_26,Consumer,Canada
+27,Customer_27,Consumer,UK
+28,Customer_28,Small Business,Canada
+29,Customer_29,Small Business,UK
+30,Customer_30,Small Business,China
+31,Customer_31,Corporate,USA
+32,Customer_32,Small Business,UAE
+33,Customer_33,Corporate,Australia
+34,Customer_34,Corporate,UAE
+35,Customer_35,Small Business,UAE
+36,Customer_36,Corporate,UAE
+37,Customer_37,Small Business,Canada
+38,Customer_38,Small Business,UK
+39,Customer_39,Consumer,Brazil
+40,Customer_40,Small Business,China
+41,Customer_41,Consumer,Germany
+42,Customer_42,Small Business,UAE
+43,Customer_43,Small Business,France
+44,Customer_44,Consumer,Canada
+45,Customer_45,Consumer,Australia
+46,Customer_46,Small Business,Germany
+47,Customer_47,Corporate,Brazil
+48,Customer_48,Consumer,France
+49,Customer_49,Corporate,Brazil
+50,Customer_50,Corporate,Germany
+51,Customer_51,Corporate,UAE
+52,Customer_52,Consumer,France
+53,Customer_53,Corporate,Brazil
+54,Customer_54,Consumer,Australia
+55,Customer_55,Corporate,UK
+56,Customer_56,Small Business,USA
+57,Customer_57,Small Business,UK
+58,Customer_58,Consumer,Germany
+59,Customer_59,Small Business,Canada
+60,Customer_60,Small Business,USA
+61,Customer_61,Corporate,China
+62,Customer_62,Consumer,Australia
+63,Customer_63,Corporate,China
+64,Customer_64,Corporate,France
+65,Customer_65,Corporate,USA
+66,Customer_66,Corporate,China
+67,Customer_67,Corporate,China
+68,Customer_68,Corporate,Brazil
+69,Customer_69,Corporate,UK
+70,Customer_70,Consumer,Brazil
+71,Customer_71,Small Business,USA
+72,Customer_72,Corporate,USA
+73,Customer_73,Corporate,Germany
+74,Customer_74,Corporate,Brazil
+75,Customer_75,Corporate,India
+76,Customer_76,Corporate,UK
+77,Customer_77,Corporate,USA
+78,Customer_78,Small Business,Germany
+79,Customer_79,Small Business,Brazil
+80,Customer_80,Corporate,UK
+81,Customer_81,Small Business,Brazil
+82,Customer_82,Consumer,China
+83,Customer_83,Corporate,Germany
+84,Customer_84,Consumer,UK
+85,Customer_85,Consumer,UAE
+86,Customer_86,Corporate,France
+87,Customer_87,Small Business,France
+88,Customer_88,Consumer,UK
+89,Customer_89,Corporate,Brazil
+90,Customer_90,Consumer,Germany
+91,Customer_91,Consumer,France
+92,Customer_92,Consumer,Germany
+93,Customer_93,Consumer,France
+94,Customer_94,Small Business,China
+95,Customer_95,Consumer,Brazil
+96,Customer_96,Consumer,China
+97,Customer_97,Consumer,France
+98,Customer_98,Small Business,UAE
+99,Customer_99,Consumer,UAE
+100,Customer_100,Consumer,China
+101,Customer_101,Small Business,UAE
+102,Customer_102,Small Business,France
+103,Customer_103,Small Business,UK
+104,Customer_104,Consumer,China
+105,Customer_105,Small Business,Canada
+106,Customer_106,Small Business,Brazil
+107,Customer_107,Consumer,UAE
+108,Customer_108,Small Business,UAE
+109,Customer_109,Consumer,USA
+110,Customer_110,Corporate,India
+111,Customer_111,Small Business,China
+112,Customer_112,Corporate,Australia
+113,Customer_113,Consumer,UAE
+114,Customer_114,Small Business,Brazil
+115,Customer_115,Consumer,Canada
+116,Customer_116,Corporate,UAE
+117,Customer_117,Consumer,Canada
+118,Customer_118,Small Business,France
+119,Customer_119,Small Business,France
+120,Customer_120,Corporate,India
+121,Customer_121,Consumer,UK
+122,Customer_122,Small Business,Australia
+123,Customer_123,Corporate,USA
+124,Customer_124,Small Business,India
+125,Customer_125,Small Business,Germany
+126,Customer_126,Consumer,USA
+127,Customer_127,Small Business,China
+128,Customer_128,Consumer,Brazil
+129,Customer_129,Small Business,Germany
+130,Customer_130,Corporate,Germany
+131,Customer_131,Small Business,India
+132,Customer_132,Consumer,UK
+133,Customer_133,Consumer,India
+134,Customer_134,Corporate,China
+135,Customer_135,Small Business,UAE
+136,Customer_136,Small Business,UAE
+137,Customer_137,Corporate,UK
+138,Customer_138,Small Business,China
+139,Customer_139,Small Business,UK
+140,Customer_140,Consumer,Canada
+141,Customer_141,Small Business,UAE
+142,Customer_142,Small Business,Germany
+143,Customer_143,Corporate,Australia
+144,Customer_144,Corporate,Brazil
+145,Customer_145,Consumer,China
+146,Customer_146,Small Business,USA
+147,Customer_147,Small Business,UK
+148,Customer_148,Small Business,Brazil
+149,Customer_149,Consumer,USA
+150,Customer_150,Consumer,Brazil
+151,Customer_151,Corporate,Australia
+152,Customer_152,Consumer,USA
+153,Customer_153,Small Business,India
+154,Customer_154,Small Business,France
+155,Customer_155,Consumer,India
+156,Customer_156,Small Business,UAE
+157,Customer_157,Small Business,France
+158,Customer_158,Consumer,India
+159,Customer_159,Consumer,France
+160,Customer_160,Small Business,France
+161,Customer_161,Small Business,Germany
+162,Customer_162,Small Business,UK
+163,Customer_163,Corporate,UK
+164,Customer_164,Corporate,Germany
+165,Customer_165,Corporate,Brazil
+166,Customer_166,Consumer,Canada
+167,Customer_167,Corporate,Brazil
+168,Customer_168,Consumer,USA
+169,Customer_169,Consumer,USA
+170,Customer_170,Corporate,France
+171,Customer_171,Corporate,India
+172,Customer_172,Corporate,India
+173,Customer_173,Small Business,UK
+174,Customer_174,Corporate,China
+175,Customer_175,Small Business,Brazil
+176,Customer_176,Consumer,UAE
+177,Customer_177,Small Business,Australia
+178,Customer_178,Corporate,India
+179,Customer_179,Consumer,Australia
+180,Customer_180,Consumer,France
+181,Customer_181,Consumer,Australia
+182,Customer_182,Small Business,UAE
+183,Customer_183,Corporate,Germany
+184,Customer_184,Consumer,UAE
+185,Customer_185,Consumer,Australia
+186,Customer_186,Consumer,UAE
+187,Customer_187,Small Business,Canada
+188,Customer_188,Small Business,France
+189,Customer_189,Corporate,Brazil
+190,Customer_190,Small Business,Germany
+191,Customer_191,Consumer,India
+192,Customer_192,Corporate,USA
+193,Customer_193,Consumer,Brazil
+194,Customer_194,Consumer,USA
+195,Customer_195,Small Business,France
+196,Customer_196,Corporate,Germany
+197,Customer_197,Small Business,UK
+198,Customer_198,Small Business,India
+199,Customer_199,Corporate,Canada
+200,Customer_200,Consumer,UK
+201,Customer_201,Consumer,France
+202,Customer_202,Corporate,Brazil
+203,Customer_203,Consumer,Canada
+204,Customer_204,Corporate,UAE
+205,Customer_205,Corporate,Australia
+206,Customer_206,Small Business,Canada
+207,Customer_207,Corporate,France
+208,Customer_208,Small Business,China
+209,Customer_209,Consumer,Australia
+210,Customer_210,Consumer,USA
+211,Customer_211,Consumer,India
+212,Customer_212,Consumer,USA
+213,Customer_213,Small Business,Canada
+214,Customer_214,Consumer,USA
+215,Customer_215,Corporate,France
+216,Customer_216,Corporate,UAE
+217,Customer_217,Corporate,Brazil
+218,Customer_218,Small Business,India
+219,Customer_219,Consumer,USA
+220,Customer_220,Consumer,USA
+221,Customer_221,Consumer,Canada
+222,Customer_222,Small Business,Brazil
+223,Customer_223,Corporate,UK
+224,Customer_224,Corporate,USA
+225,Customer_225,Consumer,France
+226,Customer_226,Corporate,China
+227,Customer_227,Corporate,India
+228,Customer_228,Small Business,USA
+229,Customer_229,Small Business,France
+230,Customer_230,Small Business,France
+231,Customer_231,Small Business,India
+232,Customer_232,Consumer,UK
+233,Customer_233,Small Business,France
+234,Customer_234,Corporate,China
+235,Customer_235,Consumer,France
+236,Customer_236,Corporate,France
+237,Customer_237,Corporate,France
+238,Customer_238,Corporate,UAE
+239,Customer_239,Small Business,UAE
+240,Customer_240,Small Business,UK
+241,Customer_241,Consumer,USA
+242,Customer_242,Consumer,France
+243,Customer_243,Small Business,Brazil
+244,Customer_244,Corporate,USA
+245,Customer_245,Consumer,UK
+246,Customer_246,Small Business,Germany
+247,Customer_247,Small Business,USA
+248,Customer_248,Small Business,USA
+249,Customer_249,Corporate,Australia
+250,Customer_250,Small Business,Canada
+251,Customer_251,Small Business,Australia
+252,Customer_252,Small Business,China
+253,Customer_253,Small Business,UAE
+254,Customer_254,Consumer,UAE
+255,Customer_255,Consumer,Canada
+256,Customer_256,Small Business,India
+257,Customer_257,Corporate,India
+258,Customer_258,Consumer,UK
+259,Customer_259,Small Business,Canada
+260,Customer_260,Consumer,USA
+261,Customer_261,Consumer,India
+262,Customer_262,Corporate,France
+263,Customer_263,Small Business,Brazil
+264,Customer_264,Small Business,USA
+265,Customer_265,Corporate,China
+266,Customer_266,Corporate,France
+267,Customer_267,Small Business,France
+268,Customer_268,Small Business,Canada
+269,Customer_269,Corporate,UK
+270,Customer_270,Consumer,China
+271,Customer_271,Consumer,India
+272,Customer_272,Corporate,Canada
+273,Customer_273,Consumer,India
+274,Customer_274,Corporate,Canada
+275,Customer_275,Consumer,Canada
+276,Customer_276,Consumer,Canada
+277,Customer_277,Small Business,UK
+278,Customer_278,Small Business,Canada
+279,Customer_279,Consumer,Germany
+280,Customer_280,Consumer,Brazil
+281,Customer_281,Small Business,India
+282,Customer_282,Small Business,USA
+283,Customer_283,Small Business,Australia
+284,Customer_284,Corporate,China
+285,Customer_285,Consumer,UAE
+286,Customer_286,Small Business,UK
+287,Customer_287,Consumer,USA
+288,Customer_288,Corporate,France
+289,Customer_289,Corporate,Germany
+290,Customer_290,Small Business,UAE
+291,Customer_291,Corporate,Australia
+292,Customer_292,Consumer,USA
+293,Customer_293,Small Business,UAE
+294,Customer_294,Consumer,USA
+295,Customer_295,Consumer,Germany
+296,Customer_296,Corporate,Australia
+297,Customer_297,Corporate,France
+298,Customer_298,Corporate,Canada
+299,Customer_299,Corporate,India
+300,Customer_300,Corporate,France
+301,Customer_301,Small Business,Canada
+302,Customer_302,Consumer,UK
+303,Customer_303,Consumer,Brazil
+304,Customer_304,Consumer,China
+305,Customer_305,Consumer,China
+306,Customer_306,Corporate,India
+307,Customer_307,Consumer,Australia
+308,Customer_308,Small Business,Germany
+309,Customer_309,Small Business,Australia
+310,Customer_310,Consumer,Germany
+311,Customer_311,Consumer,Australia
+312,Customer_312,Small Business,Brazil
+313,Customer_313,Small Business,UK
+314,Customer_314,Corporate,UK
+315,Customer_315,Small Business,Canada
+316,Customer_316,Corporate,UAE
+317,Customer_317,Corporate,UK
+318,Customer_318,Corporate,UK
+319,Customer_319,Corporate,France
+320,Customer_320,Corporate,France
+321,Customer_321,Consumer,Canada
+322,Customer_322,Small Business,UAE
+323,Customer_323,Corporate,India
+324,Customer_324,Small Business,France
+325,Customer_325,Small Business,India
+326,Customer_326,Corporate,USA
+327,Customer_327,Consumer,France
+328,Customer_328,Corporate,Brazil
+329,Customer_329,Consumer,UAE
+330,Customer_330,Small Business,Canada
+331,Customer_331,Consumer,USA
+332,Customer_332,Consumer,UAE
+333,Customer_333,Consumer,Brazil
+334,Customer_334,Small Business,UAE
+335,Customer_335,Small Business,Brazil
+336,Customer_336,Consumer,Brazil
+337,Customer_337,Consumer,India
+338,Customer_338,Corporate,Australia
+339,Customer_339,Consumer,USA
+340,Customer_340,Corporate,UAE
+341,Customer_341,Consumer,Germany
+342,Customer_342,Corporate,USA
+343,Customer_343,Small Business,Australia
+344,Customer_344,Consumer,USA
+345,Customer_345,Consumer,UK
+346,Customer_346,Consumer,Germany
+347,Customer_347,Consumer,Australia
+348,Customer_348,Corporate,India
+349,Customer_349,Consumer,UAE
+350,Customer_350,Small Business,China
+351,Customer_351,Small Business,Australia
+352,Customer_352,Consumer,Canada
+353,Customer_353,Small Business,UAE
+354,Customer_354,Consumer,Australia
+355,Customer_355,Consumer,UK
+356,Customer_356,Small Business,China
+357,Customer_357,Consumer,UK
+358,Customer_358,Small Business,China
+359,Customer_359,Corporate,Canada
+360,Customer_360,Consumer,UAE
+361,Customer_361,Corporate,India
+362,Customer_362,Small Business,UK
+363,Customer_363,Corporate,UK
+364,Customer_364,Corporate,Brazil
+365,Customer_365,Small Business,China
+366,Customer_366,Corporate,France
+367,Customer_367,Corporate,UAE
+368,Customer_368,Small Business,China
+369,Customer_369,Corporate,Brazil
+370,Customer_370,Small Business,USA
+371,Customer_371,Corporate,China
+372,Customer_372,Small Business,India
+373,Customer_373,Small Business,UAE
+374,Customer_374,Corporate,Brazil
+375,Customer_375,Corporate,USA
+376,Customer_376,Corporate,Germany
+377,Customer_377,Consumer,Brazil
+378,Customer_378,Consumer,Germany
+379,Customer_379,Consumer,UAE
+380,Customer_380,Small Business,UK
+381,Customer_381,Corporate,Brazil
+382,Customer_382,Small Business,Canada
+383,Customer_383,Consumer,Germany
+384,Customer_384,Corporate,India
+385,Customer_385,Small Business,Canada
+386,Customer_386,Corporate,Australia
+387,Customer_387,Small Business,Australia
+388,Customer_388,Corporate,USA
+389,Customer_389,Consumer,UK
+390,Customer_390,Consumer,UAE
+391,Customer_391,Corporate,Brazil
+392,Customer_392,Small Business,France
+393,Customer_393,Consumer,India
+394,Customer_394,Consumer,Germany
+395,Customer_395,Consumer,UAE
+396,Customer_396,Corporate,Canada
+397,Customer_397,Corporate,Australia
+398,Customer_398,Small Business,India
+399,Customer_399,Small Business,France
+400,Customer_400,Small Business,Brazil
+401,Customer_401,Corporate,USA
+402,Customer_402,Corporate,France
+403,Customer_403,Small Business,India
+404,Customer_404,Small Business,France
+405,Customer_405,Corporate,India
+406,Customer_406,Small Business,India
+407,Customer_407,Consumer,China
+408,Customer_408,Corporate,Germany
+409,Customer_409,Small Business,Australia
+410,Customer_410,Corporate,China
+411,Customer_411,Consumer,Brazil
+412,Customer_412,Corporate,China
+413,Customer_413,Corporate,UK
+414,Customer_414,Corporate,UK
+415,Customer_415,Corporate,Australia
+416,Customer_416,Consumer,France
+417,Customer_417,Corporate,Germany
+418,Customer_418,Corporate,Australia
+419,Customer_419,Small Business,India
+420,Customer_420,Corporate,Canada
+421,Customer_421,Small Business,Germany
+422,Customer_422,Consumer,Germany
+423,Customer_423,Consumer,India
+424,Customer_424,Consumer,India
+425,Customer_425,Consumer,USA
+426,Customer_426,Small Business,Australia
+427,Customer_427,Corporate,India
+428,Customer_428,Consumer,UK
+429,Customer_429,Corporate,Brazil
+430,Customer_430,Small Business,Canada
+431,Customer_431,Small Business,Australia
+432,Customer_432,Small Business,UAE
+433,Customer_433,Consumer,UK
+434,Customer_434,Corporate,France
+435,Customer_435,Corporate,India
+436,Customer_436,Corporate,UAE
+437,Customer_437,Small Business,India
+438,Customer_438,Consumer,Germany
+439,Customer_439,Small Business,UK
+440,Customer_440,Small Business,Germany
+441,Customer_441,Corporate,USA
+442,Customer_442,Small Business,Germany
+443,Customer_443,Corporate,USA
+444,Customer_444,Consumer,USA
+445,Customer_445,Corporate,UAE
+446,Customer_446,Consumer,India
+447,Customer_447,Corporate,France
+448,Customer_448,Small Business,Germany
+449,Customer_449,Small Business,UK
+450,Customer_450,Consumer,USA
+451,Customer_451,Consumer,India
+452,Customer_452,Consumer,Canada
+453,Customer_453,Corporate,Australia
+454,Customer_454,Corporate,UAE
+455,Customer_455,Consumer,France
+456,Customer_456,Small Business,China
+457,Customer_457,Corporate,UAE
+458,Customer_458,Corporate,Canada
+459,Customer_459,Corporate,Australia
+460,Customer_460,Consumer,Canada
+461,Customer_461,Consumer,Germany
+462,Customer_462,Consumer,USA
+463,Customer_463,Consumer,France
+464,Customer_464,Consumer,Brazil
+465,Customer_465,Small Business,USA
+466,Customer_466,Small Business,Brazil
+467,Customer_467,Consumer,Australia
+468,Customer_468,Corporate,India
+469,Customer_469,Consumer,China
+470,Customer_470,Small Business,UK
+471,Customer_471,Small Business,USA
+472,Customer_472,Corporate,France
+473,Customer_473,Small Business,Canada
+474,Customer_474,Consumer,France
+475,Customer_475,Corporate,Australia
+476,Customer_476,Consumer,Brazil
+477,Customer_477,Consumer,Canada
+478,Customer_478,Corporate,UK
+479,Customer_479,Consumer,UK
+480,Customer_480,Small Business,USA
+481,Customer_481,Consumer,Australia
+482,Customer_482,Corporate,India
+483,Customer_483,Corporate,Australia
+484,Customer_484,Corporate,Brazil
+485,Customer_485,Consumer,France
+486,Customer_486,Corporate,UK
+487,Customer_487,Corporate,France
+488,Customer_488,Consumer,France
+489,Customer_489,Small Business,France
+490,Customer_490,Consumer,UK
+491,Customer_491,Corporate,UAE
+492,Customer_492,Corporate,Germany
+493,Customer_493,Consumer,Brazil
+494,Customer_494,Small Business,UAE
+495,Customer_495,Corporate,Brazil
+496,Customer_496,Corporate,Canada
+497,Customer_497,Corporate,Australia
+498,Customer_498,Consumer,Australia
+499,Customer_499,Corporate,China
+500,Customer_500,Small Business,Australia
